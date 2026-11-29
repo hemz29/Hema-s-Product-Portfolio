@@ -28,6 +28,8 @@ STORIES = [
     title="An engineering organisation’s memory is everywhere except where you need it",
     card="I lead a platform that turns scattered engineering knowledge into shared, reusable context for people and AI agents.",
     stat="8+ → 1", cap="knowledge sources, one shared context layer", tint=True,
+    cover_img="knowledge-platform.svg",
+    images=[("knowledge-platform.svg","Diagram: scattered knowledge sources flow into one shared semantic context layer, which accelerates the product lifecycle. Discover and Design are live; Build, Test, Deploy and Operate come next.","A shared semantic layer turns scattered engineering knowledge into context that speeds up every stage of the lifecycle, starting with discovery and design.")],
     standfirst="I’m the Senior Technical Product Lead for an enterprise knowledge engineering platform at a large UK telco. It turns scattered engineering context into one trusted, reusable layer that AI tools across the product lifecycle can build on, so teams ship faster with less rework.",
     meta=[("Role","Senior Technical Product Lead"),("Started","November 2026"),("Status","Developing story")],
     actions=[],
