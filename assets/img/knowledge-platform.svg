@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t d">
+  <title id="t">A semantic layer accelerating the product lifecycle</title>
+  <desc id="d">Scattered knowledge sources (wiki, work tracker, documents, email, meeting transcripts, workshop boards, engineering docs and people) flow into one shared semantic context layer, which feeds the product lifecycle. Discover and Design are live; Build, Test, Deploy and Operate come next.</desc>
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f6f5c" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#1f6f5c" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="speed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1f6f5c"/>
+      <stop offset="1" stop-color="#1f6f5c" stop-opacity="0.15"/>
+    </linearGradient>
+    <style>
+      .src{fill:#fff;stroke:#d9dfdb;stroke-width:2}
+      .srct{font:500 26px 'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;fill:#3a3f3c}
+      .cap{font:600 20px 'Hanken Grotesk',system-ui,sans-serif;letter-spacing:4px;fill:#8a908c}
+      .line{stroke:url(#flow);stroke-width:3;fill:none}
+      .layer-t{font:400 58px 'Instrument Serif',Georgia,'Times New Roman',serif;fill:#fff}
+      .layer-s{font:500 24px 'Hanken Grotesk',system-ui,sans-serif;fill:#d6ebe3;letter-spacing:1px}
+      .stg{font:600 26px 'Hanken Grotesk',system-ui,sans-serif}
+      .tag{font:600 17px 'Hanken Grotesk',system-ui,sans-serif;letter-spacing:2px}
+    </style>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#f4f8f6"/>
+
+  <!-- converging flows -->
+  <g class="line">
+    <path d="M195 190 C195 330, 560 330, 640 420"/>
+    <path d="M435 230 C435 340, 640 340, 700 420"/>
+    <path d="M365 315 C365 380, 640 370, 720 420"/>
+    <path d="M695 180 C695 320, 760 330, 780 420"/>
+    <path d="M915 235 C915 330, 830 340, 820 420"/>
+    <path d="M1180 185 C1180 330, 900 330, 880 420"/>
+    <path d="M1240 310 C1240 370, 940 370, 920 420"/>
+    <path d="M1435 240 C1435 350, 1000 340, 960 420"/>
+  </g>
+
+  <!-- 1. Scattered sources -->
+  <text class="cap" x="1500" y="92" text-anchor="end">SCATTERED KNOWLEDGE</text>
+  <g>
+    <rect class="src" x="110"  y="130" width="170" height="60" rx="30"/><text class="srct" x="195"  y="169" text-anchor="middle">Wiki</text>
+    <rect class="src" x="320"  y="170" width="230" height="60" rx="30"/><text class="srct" x="435"  y="209" text-anchor="middle">Work tracker</text>
+    <rect class="src" x="590"  y="120" width="210" height="60" rx="30"/><text class="srct" x="695"  y="159" text-anchor="middle">Documents</text>
+    <rect class="src" x="840"  y="175" width="150" height="60" rx="30"/><text class="srct" x="915"  y="214" text-anchor="middle">Email</text>
+    <rect class="src" x="1030" y="125" width="300" height="60" rx="30"/><text class="srct" x="1180" y="164" text-anchor="middle">Meeting transcripts</text>
+    <rect class="src" x="1370" y="180" width="130" height="60" rx="30"/><text class="srct" x="1435" y="219" text-anchor="middle">People</text>
+    <rect class="src" x="230"  y="255" width="270" height="60" rx="30"/><text class="srct" x="365"  y="294" text-anchor="middle">Workshop boards</text>
+    <rect class="src" x="1090" y="250" width="300" height="60" rx="30"/><text class="srct" x="1240" y="289" text-anchor="middle">Engineering docs</text>
+  </g>
+
+  <!-- 2. Semantic layer -->
+  <rect x="110" y="420" width="1390" height="170" rx="28" fill="#1f6f5c"/>
+  <text class="layer-t" x="805" y="500" text-anchor="middle">Shared semantic context layer</text>
+  <text class="layer-s" x="805" y="548" text-anchor="middle">sourced · current · permission-aware · reusable by every team and AI agent</text>
+
+  <!-- feed down -->
+  <path d="M805 590 L805 650" stroke="#1f6f5c" stroke-width="4"/>
+  <path d="M791 640 L805 660 L819 640" fill="none" stroke="#1f6f5c" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- 3. Product lifecycle, accelerated -->
+  <text class="cap" x="110" y="712">PRODUCT LIFECYCLE, ACCELERATED</text>
+  <rect x="110" y="800" width="1390" height="8" rx="4" fill="#dfe6e2"/>
+  <rect x="110" y="800" width="560" height="8" rx="4" fill="url(#speed)"/>
+  <g fill="none" stroke="#1f6f5c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M560 780 l22 24 l-22 24"/><path d="M600 780 l22 24 l-22 24" opacity=".6"/><path d="M640 780 l22 24 l-22 24" opacity=".3"/>
+  </g>
+
+  <!-- live stages -->
+  <g>
+    <rect x="110" y="740" width="200" height="128" rx="20" fill="#1f6f5c"/>
+    <text class="stg" x="210" y="805" text-anchor="middle" fill="#fff">Discover</text>
+    <text class="tag" x="210" y="842" text-anchor="middle" fill="#bfe2d4">LIVE</text>
+    <rect x="335" y="740" width="200" height="128" rx="20" fill="#1f6f5c"/>
+    <text class="stg" x="435" y="805" text-anchor="middle" fill="#fff">Design</text>
+    <text class="tag" x="435" y="842" text-anchor="middle" fill="#bfe2d4">LIVE</text>
+  </g>
+  <!-- next stages -->
+  <g>
+    <rect x="700"  y="740" width="180" height="128" rx="20" fill="#fff" stroke="#d9dfdb" stroke-width="2" stroke-dasharray="8 7"/>
+    <text class="stg" x="790"  y="805" text-anchor="middle" fill="#7c827e">Build</text>
+    <text class="tag" x="790"  y="842" text-anchor="middle" fill="#a3a9a5">NEXT</text>
+    <rect x="905"  y="740" width="180" height="128" rx="20" fill="#fff" stroke="#d9dfdb" stroke-width="2" stroke-dasharray="8 7"/>
+    <text class="stg" x="995"  y="805" text-anchor="middle" fill="#7c827e">Test</text>
+    <text class="tag" x="995"  y="842" text-anchor="middle" fill="#a3a9a5">NEXT</text>
+    <rect x="1110" y="740" width="180" height="128" rx="20" fill="#fff" stroke="#d9dfdb" stroke-width="2" stroke-dasharray="8 7"/>
+    <text class="stg" x="1200" y="805" text-anchor="middle" fill="#7c827e">Deploy</text>
+    <text class="tag" x="1200" y="842" text-anchor="middle" fill="#a3a9a5">NEXT</text>
+    <rect x="1315" y="740" width="185" height="128" rx="20" fill="#fff" stroke="#d9dfdb" stroke-width="2" stroke-dasharray="8 7"/>
+    <text class="stg" x="1407" y="805" text-anchor="middle" fill="#7c827e">Operate</text>
+    <text class="tag" x="1407" y="842" text-anchor="middle" fill="#a3a9a5">NEXT</text>
+  </g>
+
+  <text class="srct" x="110" y="935" fill="#5f6662">Faster, better, reusable: every feature leaves context behind for the next one.</text>
+</svg>
