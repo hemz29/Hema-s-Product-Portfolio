@@ -389,12 +389,12 @@ def index():
     ]
     p_html = "".join(f'<div><span class="n">0{i}</span><h3>{escape(a)}</h3><p>{escape(b)}</p></div>' for i,(a,b) in enumerate(principles,1))
     pr_html = "".join(f"<li><strong>{escape(a)}</strong><span>{escape(b)}</span></li>" for a,b in problems)
-    return head(f"{NAME} · AI product leader", "Hema Vadali: Senior Technical Product Lead. Stories of AI products, platforms and the decisions behind them.", 0) + f"""
+    return head(f"{NAME} · Product leader", "Hema Vadali: Senior Technical Product Lead. Stories of products, platforms and the decisions behind them.", 0) + f"""
 <main id="main">
 <section class="hero"><div class="wrap">
   <div><div class="eyebrow"><i></i>Senior Technical Product Lead · Bengaluru</div>
-  <h1>I turn messy, human problems into AI products <em>people trust.</em></h1></div>
-  <div><p>Twenty years across investment banking, cloud finance and engineering platforms. Today I lead an enterprise knowledge platform, and in my own time I build AI products end to end.</p>
+  <h1>I turn messy, human problems into products and experiences <em>people trust.</em></h1></div>
+  <div><p>Twenty years across investment banking, cloud finance and engineering platforms. Today I lead an enterprise knowledge platform, and in my own time I build products end to end, with AI as my thinking partner throughout.</p>
   <div class="btns"><a class="btn solid" href="#work">See the work ↓</a><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
 </div></section>
 
