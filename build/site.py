@@ -7,8 +7,10 @@ Edit the STORIES list below and re-run; the output is plain HTML with no runtime
 """
 from html import escape
 from pathlib import Path
+import hashlib
 
 ROOT = Path(__file__).resolve().parent.parent
+CSS_VER = hashlib.sha1((ROOT / "assets/css/style.css").read_bytes()).hexdigest()[:8]  # cache-buster
 NAME = "Hema Vadali"
 EMAIL = "hemlata.v.29@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/hemlata-vadali"
@@ -335,7 +337,7 @@ def head(title, desc, depth):
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6f5c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
 {FONTS}
-<link rel="stylesheet" href="{up}assets/css/style.css">
+<link rel="stylesheet" href="{up}assets/css/style.css?v={CSS_VER}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -393,8 +395,9 @@ def index():
 <main id="main">
 <section class="hero"><div class="wrap">
   <div><div class="eyebrow"><i></i>Senior Technical Product Lead · Bengaluru</div>
-  <h1>I turn messy, human problems into products and experiences <em>people trust.</em></h1></div>
-  <div><p>Twenty years across investment banking, cloud finance and engineering platforms. Today I lead an enterprise knowledge platform, and in my own time I build products end to end, with AI as my thinking partner throughout.</p>
+  <h1>I turn messy, human problems into products and experiences <em>people trust.</em></h1>
+  <p class="hero-sub">AI is my thinking partner through all of it.</p></div>
+  <div><p>Twenty years across investment banking, cloud finance and engineering platforms. Today I lead an enterprise knowledge platform, and in my own time I build products end to end.</p>
   <div class="btns"><a class="btn solid" href="#work">See the work ↓</a><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
 </div></section>
 
