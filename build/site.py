@@ -74,7 +74,7 @@ STORIES = [
     stat="14 / 17", cap="parents couldn’t reliably check their child’s Kannada",
     standfirst="Many Bengaluru children study Kannada as a third language, and most of their parents can’t check a single answer. Kali Kannada takes a child from the school chapter to a marked, handwritten exam paper.",
     meta=[("Type","Personal product, live beta"),("Role","Sole founder-builder"),("Year","2026")],
-    actions=[("Try Kali Kannada ↗","https://kali-kannada.vercel.app"),("Code ↗","https://github.com/hemz29/Kali_Kannada")],
+    actions=[("Try Kali Kannada ↗","https://kali-kannada.vercel.app"),("Code ↗","https://github.com/hemz29/Kali_Kannada"),("Buildathon deck (PDF) ↗","../assets/docs/kali-kannada-buildathon-deck.pdf")],
     cover_img="kali-kannada-cover.webp",
     images=[("kali-kannada-home.webp","Kali Kannada home page: Kannada practice for your child, with progress you can follow","The front door: start free, no sign-up, with trust signals parents asked for."),
             ("kali-kannada-dashboard.webp","Kali Kannada learner dashboard with lessons, practice tests and an exam-readiness gauge","The learner’s dashboard: chapters, grammar, school-format tests and an exam-readiness estimate.")],
@@ -273,7 +273,7 @@ STORIES = [
     standfirst="At a large UK telco, cloud bills were paid centrally and felt by no one. I built the FinOps function that changed that: chargeback across three cloud providers, a champions network in every business unit, and a community of 200+ practitioners.",
     meta=[("Role","Cloud FinOps Senior Manager"),("Duration","2021 – 2026"),("Recognition","Transformation award from the CIO organisation")],
     actions=[],
-    facts=[("3","cloud providers in one chargeback model"),
+    facts=[("$60M","a year of cloud spend across 3 providers, in one chargeback model"),
            ("200+","members in the FinOps community"),
            ("Crawl → Run","maturity framework for continuous improvement")],
     body="""
@@ -281,7 +281,7 @@ STORIES = [
 <p>When cloud costs land on a central budget, nobody who makes the spending decisions sees the bill. Engineering teams can’t optimise what they can’t see, and finance can’t forecast what nobody owns.</p>
 <h2>What I built</h2>
 <ul>
-<li><strong>Chargeback across three clouds.</strong> I set up and launched the chargeback of AWS, Azure and Google Cloud costs to the teams that use them, so every bill has an owner.</li>
+<li><strong>Chargeback across three clouds.</strong> I set up and launched the chargeback of AWS, Azure and Google Cloud costs, about $60M a year, to the teams that use them, so every bill has an owner.</li>
 <li><strong>A champions programme.</strong> I trained champions in each business unit, so FinOps became something units do themselves rather than something done to them.</li>
 <li><strong>Insight leaders can act on.</strong> I set up central reporting on vendor commitments, risk, and people metrics like skill gaps and learning needs, backed by a full risk process to identify, log, monitor and mitigate.</li>
 <li><strong>A maturity framework.</strong> I designed an internal Crawl → Walk → Run assessment, so improvement became continuous and measurable.</li>
@@ -433,7 +433,7 @@ def index():
   <div class="shead"><h2>By the numbers</h2><span>Value added so far</span></div>
   <div class="numbers">
     <div><b>20 yrs</b><span>across finance, change, cloud and product</span></div>
-    <div><b>3</b><span>cloud providers brought into one chargeback model</span></div>
+    <div><b>$60M</b><span>a year of cloud spend across 3 providers, brought into one chargeback model</span></div>
     <div><b>200+</b><span>practitioners in a FinOps community I grew</span></div>
     <div><b>5</b><span>AI products built hands-on in 2026</span></div>
   </div>
